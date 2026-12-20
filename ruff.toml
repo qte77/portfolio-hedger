@@ -1,4 +1,4 @@
-# Lint for scripts/*.py (make lint). Rule sets: the first two rungs of an internal baseline ruff graduation path
+# Lint for scripts/*.py (make lint). Rule sets: the first two rungs of an internal baseline ruff graduation path:
 # baseline E, F, I, N, W, UP and quality B, S, SIM, RUF.
 line-length = 120
 
